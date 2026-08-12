@@ -195,6 +195,17 @@ Plus all standard SVG props.
 
 Check out the [live demo](https://icons8.github.io/liquid-glass-icons) to see all icons in action.
 
+## 🧊 More from Icons8
+
+This repo is a 100-icon taste of the **Liquid Glass** style. The full set lives on Icons8:
+
+- **[4,800+ Liquid Glass icons](https://icons8.com/icons/liquid-glass?utm_source=github)** — the complete style, free, in SVG & PNG
+- **[Liquid Glass Color](https://icons8.com/icons/liquid-glass-color?utm_source=github)** — 3,000+ icons, same look with built-in color
+- **[1.5M+ icons](https://icons8.com/icons?utm_source=github)** — 132 consistent styles (iOS 27, Windows 11, Material, Glyph Neue…), recolorable SVG & PNG
+- **[110,000+ illustrations](https://icons8.com/illustrations?utm_source=github)** — 345 styles: flat, 3D, hand-drawn, animated
+
+Into the glassy look? See also [Glassmorphism](https://icons8.com/icons/glassmorphism?utm_source=github) and [Skeuomorphism](https://icons8.com/icons/skeuomorphism?utm_source=github).
+
 ## 📄 License
 
 MIT © [Icons8](https://icons8.com)
